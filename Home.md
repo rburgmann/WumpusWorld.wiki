@@ -1,6 +1,6 @@
 # Welcome to the WumpusWorld wiki!
 
-# Journal
+# [Journal](https://github.com/rburgmann/WumpusWorld/wiki/Journal)
 
 # Requirements
 
