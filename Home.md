@@ -1,14 +1,14 @@
 # Welcome to the WumpusWorld wiki!
 
-# [Journal](https://github.com/rburgmann/WumpusWorld/wiki/Journal)
+## [Journal](https://github.com/rburgmann/WumpusWorld/wiki/Journal)
 
-# Requirements
+## Requirements
 
-# Work Breakdown Structure
+## Work Breakdown Structure
 
-# Work Packages
+## Work Packages
 
-# Designs
+## Designs
 
 
 
