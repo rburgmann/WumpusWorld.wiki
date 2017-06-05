@@ -1,7 +1,7 @@
 # Wumpus World Simulator (WWS)
 - (1) Project Management.  
 -- (1.1) Wumpus World Wiki.  
--- (1.2) Define the work breakdown structure.
+-- (1.2) Define the work breakdown structure.  
 -- (1.3) Define the work packages.  
 -- (1.4) Define the sprints.  
 - (2) Data Modelling.  
