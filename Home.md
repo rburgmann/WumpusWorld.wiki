@@ -4,7 +4,7 @@
 
 ## [Requirements](https://github.com/rburgmann/WumpusWorld/wiki/Requirements)
 
-## [Work Breakdown Structure] (https://github.com/rburgmann/WumpusWorld/wiki/Work-Breakdown-Structure)
+## [Work Breakdown Structure](https://github.com/rburgmann/WumpusWorld/wiki/Work-Breakdown-Structure)
 
 ## Work Packages
 
