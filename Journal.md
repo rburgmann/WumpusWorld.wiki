@@ -18,3 +18,7 @@ RunIsTrue = True;
 `}`  
 
   
+Date: 6/6/17  
+
+Fleshed out the work breakdown structure and work packages along with a simple one scenario use case. It is a simple project but I find it enjoyable to put in place appropriate levels of project management. Small projects, small managament. Last night I looked at some game engines to help with the presentation and found a nice simple tutorial that I will use. It is based on native java window and graphics rendering so I will not have to over invest in learning a dedicated game engine framework. Keeping it simple.
+
