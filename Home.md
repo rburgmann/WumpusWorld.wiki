@@ -1,4 +1,4 @@
-# Welcome to the WumpusWorld wiki!
+# Welcome to the Wumpus World Simulator wiki!
 
 ## [Journal](https://github.com/rburgmann/WumpusWorld/wiki/Journal)
 
@@ -6,7 +6,7 @@
 
 ## [Work Breakdown Structure](https://github.com/rburgmann/WumpusWorld/wiki/Work-Breakdown-Structure)
 
-## Work Packages
+## [Work Packages](https://github.com/rburgmann/WumpusWorld/wiki/Work-Packages)
 
 ## Designs
 
