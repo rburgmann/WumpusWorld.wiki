@@ -27,5 +27,5 @@ Date: 8/6/17
 Worked on the main simulator engine. Very basic, just create a simple class to hold the simulator. All it does is open a window.
 
 Date: 9/6/17  
-Renumbered the [work packages](https://github.com/rburgmann/WumpusWorld/wiki/Work-Packages) so the numbers reflect the [WBS](https://github.com/rburgmann/WumpusWorld/wiki/Work-Breakdown-Structure) hierarchy. Would like to include diagrams within the wiki but have not yet worked out how to do that. 
+Renumbered the [work packages](https://github.com/rburgmann/WumpusWorld/wiki/Work-Packages) so the numbers reflect the [WBS](https://github.com/rburgmann/WumpusWorld/wiki/Work-Breakdown-Structure) hierarchy. Would like to include diagrams within the wiki but have not yet worked out how to do that. I began researching diagramming for github, there appears to be many tools available that will do it, or something like it. Again with open source and freeware tools the quality varies enormously. I've contacted one vendor that appears to have a product that supports the markdown language and specifically mentions atlassians confluence as a supported platform. We shall see. The key is to be able to easily embed the diagrams into a web page. My ideal would then be able to hyperlink from nodes to further content.
  
