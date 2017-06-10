@@ -11,7 +11,7 @@ W3101  | Build core simulator engine.
 W3201  | Build the menu to set run time options.  
 W3301  | Handle mouse and keyboard inputs.  
 W3401  | Manage updates to the world state.  
-W3501  | Build rendering engine.  
+[W3501](https://github.com/rburgmann/WumpusWorld/wiki/W3501-Rendering-Engine)  | [Build rendering engine.](https://github.com/rburgmann/WumpusWorld/wiki/W3501-Rendering-Engine)  
 W4001  | Build AI Subsystem.  
 W5101  | Acquire runtime data for later analysis.  
 W5201  | Create graphs from the runtime data.  
