@@ -8,7 +8,7 @@
 
 ## [Work Packages](https://github.com/rburgmann/WumpusWorld/wiki/Work-Packages)  
 
-## Designs
+
 
 
 
