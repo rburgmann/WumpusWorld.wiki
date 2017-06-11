@@ -1,1 +1,1 @@
-[test](https://github.com/rburgmann/WumpusWorld/blob/master/WumpusWorldSimulator/apidocs/index.html)
+[test](WumpusWorld/WumpusWorldSimulator/apidocs/index.html)
