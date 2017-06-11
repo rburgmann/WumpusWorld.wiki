@@ -18,19 +18,18 @@ Note that -1 means not present, +1 means present, I won't list it for each entry
 Things in the word | Array Location | Constraints  |  Rewards
 --- | ---  |  ---  |  ---
 The Wumpus | (0,4,4)  | Only one Wumpus per Cave system. The Wumpus doesn't move (at least for now) during the simulation. Emits a stench which occupies the adjacent grid cells.  |  -100 Adventurer becomes Wumpus poo. Ends that simulation run.
-
 Stenches | (1,4,4)  |  Doesn't move unless we enable the Wumpus to move. They occupy the cells adjacent to the Wumpus. | 0
-
 Pits | (2,4,4)  |  Don't move. They emit a breeze which is detectable in the adjacent cells of the grid by the presence of +1 in the breezes array.  | -100 Adventurer falls into bottomless pit.
-
 Breezes| (3,4,4)  |  Are emitted by Pits and occupy the cells adjacent to pits.  | 0
-
 Gold | (4,4,4)  |  Doesn't move unless the Adventurer moves it. The glittering light of the gold can be seen from the adjacent cells. |  +100 Adventurer finds the gold.
-
 Glittering | (5,4,4)  | Doesn't move unless the gold moves. | 0
-
-The Adventurer | (6,4,4)  | Can move in each cardinal direction but not diagonally. Can detect breezes, stenches and the glittering of the gold. Dies if she walks into a Pit or a cell in which the Wumpus lives. In this project I will not be modelling the arrow and the ability to kill the Wumpus. | 0 
-
+The Adventurer | (6,4,4)  | Can move in each cardinal direction but not diagonally. Can detect breezes, stenches and the glittering of the gold. Dies if she walks into a Pit or a cell in which the Wumpus lives. In this project I will not be modelling the arrow and the ability to kill the Wumpus. | 0
 Walls | (7,4,4) |  Don't move and emit no signals to any adjacent cell. | -10 Adventurer bumps into wall and hurts them self. Learns that Walls hurt.
+Visited  |  (8,4,4)  |  Changes constantly during the simulation. | 0/+2 For some experiments we may reward exploration.  
 
-Visited  |  (8,4,4)  |  Changes constantly during the simulation. | 0/+2 For some experiments we may reward exploration.
+Other rewards
+Action | Reward
+--- | ---
+Each step taken | -1 The longer you stay in the cave the worse it is for you.
+Exiting alive | +100 I may run experiments that include getting out or as others have done just up to when the Adventurer finds the goal or dies. 
+After 100 steps | -100 Like others this penalizes endless looping behavior. After 100 steps the Adventurer dies of starvation after getting lost. The cumulative penalty would be -200, 100 steps at -1 per step then an additional -100 on the hundredth step.
