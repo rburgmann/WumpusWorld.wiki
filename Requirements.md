@@ -1,10 +1,13 @@
-# User Stories
+## Introduction  
 
-The operator launches the simulator via command line or clicking on an executable jar file. A window opens up which displays the 4 x 4 grid of Wumpus World. A menu is available to select options for the simulation run. Within the 4 x 4 grid will be representations of the things within the world such as the Adventurer, the Wumpus, Pits, Breezes, Stenches, Gold and Arrows. It would be desirable to have the option to both obscure those areas that the Adventurer has not yet seen in some simulations and to reveal them in others, think "Fog of War". 
+I will use whatever representation works naturally. The user story approach is not very suited to this problem but I will write them down as I go and see if it works out. I think user stories work better in transactional systems than experimental training problems like this one.
 
-## Reporting
-The system should log statistics during it's operation in the form of a csv file that can be read and analysed using microsoft excel. Updates should write to a "New.log" file that is then closed and renamed "Cur.log" which the excel program will read every few seconds and update itself. This will hopefully reduce file contention.
-- Write some new records to "New.Log".
-- Delete "Prev.log".
-- Rename "Cur.Log" to "Prev.Log".
-- Rename "New.Log" to "Cur.Log".
+I'm keeping a list of experiments I may wish to try once the system is completed. As these ideas tend to pop in and out of existence like a virtual particle in the quantum foam I've created a page to list them as I think of them. 
+
+## What I want to be able to do.
+
+- [User Stories](https://github.com/rburgmann/WumpusWorld/wiki/User-Stories)
+- [Potential Experiments](https://github.com/rburgmann/WumpusWorld/wiki/Experiment-Ideas)
+- [Reporting](https://github.com/rburgmann/WumpusWorld/wiki/Reporting)   
+
+
