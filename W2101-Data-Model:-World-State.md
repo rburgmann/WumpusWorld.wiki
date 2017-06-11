@@ -27,9 +27,9 @@ The Adventurer | (6,4,4)  | Can move in each cardinal direction but not diagonal
 Walls | (7,4,4) |  Don't move and emit no signals to any adjacent cell. | -10 Adventurer bumps into wall and hurts them self. Learns that Walls hurt.
 Visited  |  (8,4,4)  |  Changes constantly during the simulation. | 0/+2 For some experiments we may reward exploration.  
 
-Other rewards
+## Other rewards  
 Action | Reward
 --- | ---
 Each step taken | -1 The longer you stay in the cave the worse it is for you.
-Exiting alive | +100 I may run experiments that include getting out or as others have done just up to when the Adventurer finds the goal or dies. 
+Exiting alive | +100 I may run experiments that include getting out or as others have done just up to when the Adventurer finds the goal or dies.
 After 100 steps | -100 Like others this penalizes endless looping behavior. After 100 steps the Adventurer dies of starvation after getting lost. The cumulative penalty would be -200, 100 steps at -1 per step then an additional -100 on the hundredth step.
