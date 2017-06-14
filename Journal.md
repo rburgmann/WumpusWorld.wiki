@@ -46,6 +46,6 @@ Date 13/06/17
 Spent a few hours getting the rest of the entities within the world of the Wumpus displayed properly, the pits, breezes, gold, glitter and walls. Lots of little problems that just took time to work out. Like most software problems, the little problems just need time to tinker and explore. I'd done enough methods and classes for the Adventurer and Wumpus to feel comfortable creating a general method to do the work rather than specific ones per each entity type. I could have spent days on a white board designing this through, but it would not have been as much fun. In the end you just have to do these things twice. The first time is to work out how, the second time to implement what you learnt.   
 
 Date 14/06/17   
-A tough day today. Just initializing the visited array. 
+A tough day today. Just initializing the visited array and built the Adventurer agent. It implements random movement and update the GUI on a 500 millisecond delay. Enough for today. Bad day.
 
 
