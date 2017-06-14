@@ -6,7 +6,7 @@ W1101  | [Create and maintain the wiki.](https://github.com/rburgmann/WumpusWorl
 W1201  | [Define and maintain WBS.](https://github.com/rburgmann/WumpusWorld/wiki/Work-Breakdown-Structure)
 W1301  | [Define the work packages.](https://github.com/rburgmann/WumpusWorld/wiki/Work-Packages)
 [W2101](https://github.com/rburgmann/WumpusWorld/wiki/W2101-Data-Model:-World-State)  | [Define data model for world state.](https://github.com/rburgmann/WumpusWorld/wiki/W2101-Data-Model:-World-State)  
-W2201  | Define data model for reporting.  
+[W2201](https://github.com/rburgmann/WumpusWorld/wiki/W2201-Data-Model-For-Reporting)  | [Define data model for reporting.](https://github.com/rburgmann/WumpusWorld/wiki/W2201-Data-Model-For-Reporting)  
 W3101  | Build core simulator engine.  
 W3201  | Build the menu to set run time options.  
 W3301  | Handle mouse and keyboard inputs.  
