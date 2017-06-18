@@ -54,6 +54,7 @@ Define the work package for the reporting data model. Initial focus will be on s
 Date 18/06/17  
 Integrated the property files into the code base. Creating the basic load and save was trivial but replacing my init logic to take into account the possible presence of these files took a bit longer. I introduced a few defects into the code which took a while to sort out. Along the way I cleaned the methods up, getting rid of entity specific initialization and replaced them with general methods that could work with any entity in the game world.  
 Next step is to write a log file of the experiments so I can get some base line data using random movement. Once that is done I can start building the code for the Q learner.   
+The amount of effort for the simulator is over kill but I may re-use it for other projects. Besides, an nice graphical example of Q learning gold seeking Wumpus avoiding adventurers are rare. This will make a nice contribution to the sum of human knowledge when I'm finished. Hopefully others will find it helpful when first learning about these techniques.  
 
 
 
