@@ -49,7 +49,11 @@ Date 14/06/17
 A tough day today. Just initializing the visited array and built the Adventurer agent. It implements random movement and update the GUI on a 500 millisecond delay. Enough for today. Bad day.  
 
 Date 15/06/17  
-Define the work package for the reporting data model. Initial focus will be on supporting the benchmark experiment. The data model for this will likely be sufficient for all subsequent experiments with few changes.   
+Define the work package for the reporting data model. Initial focus will be on supporting the benchmark experiment. The data model for this will likely be sufficient for all subsequent experiments with few changes.  
+
+Date 18/06/17  
+Integrated the property files into the code base. Creating the basic load and save was trivial but replacing my init logic to take into account the possible presence of these files took a bit longer. I introduced a few defects into the code which took a while to sort out. Along the way I cleaned the methods up, getting rid of entity specific initialization and replaced them with general methods that could work with any entity in the game world.  
+Next step is to write a log file of the experiments so I can get some base line data using random movement. Once that is done I can start building the code for the Q learner.   
 
 
 
