@@ -12,6 +12,6 @@ W3201  | Build the menu to set run time options.
 W3301  | Handle mouse and keyboard inputs.  
 W3401  | Manage updates to the world state.  
 [W3501](https://github.com/rburgmann/WumpusWorld/wiki/W3501-Rendering-Engine)  | [Build rendering engine.](https://github.com/rburgmann/WumpusWorld/wiki/W3501-Rendering-Engine)  
-[W4001  | Build AI Subsystem.](https://github.com/rburgmann/WumpusWorld/wiki/W4001:-AI-Engine)  
+[W4001](https://github.com/rburgmann/WumpusWorld/wiki/W4001:-AI-Engine)  | [Build AI Subsystem.](https://github.com/rburgmann/WumpusWorld/wiki/W4001:-AI-Engine)  
 W5101  | Acquire runtime data for later analysis.  
 W5201  | Create graphs from the runtime data.  
