@@ -72,7 +72,7 @@ According to my time sheet I've put in just over 80 hours into this project. It 
 I feel I've learnt enough from this exercise to start on my next project which was to use this technique for a real application.  So I can complete this and delay the start of the other project by two months or I could start the other project, dividing my time and take four months to complete this project and halve the progress on the new project.  
 I think I will start the other project by instead of rushing ahead I'll spend a bit more time upfront with the design. So an 80/20 split with 80% completing this while 20% is spent incubating the new project.   
 There are a lot of tutorials on q learning publicly available but I don't think there is anything exactly like this. I would like by the end of it to leave behind some very clear code and demonstrator for others to follow and play with.  
-Of course there is still the question of the many projects on my backlog which one do I kick of next... mmmmm
+Of course there is still the question of the many projects on my backlog which one do I kick off next... mmmmm
 
 
 
