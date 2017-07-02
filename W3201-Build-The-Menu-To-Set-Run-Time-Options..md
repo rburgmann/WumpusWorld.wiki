@@ -7,4 +7,9 @@ The menu bar for the Wumpus World Simulator is simple.
     *** Save As  
     *** Close (Without saving).  
     ** Edit (The current properties settings). Opens a popup.  
-    ** Run. Runs the simulator.
+    ** Run. Runs the simulator.   
+
+
+
+Useful links:   
+<https://docs.oracle.com/javase/tutorial/uiswing/components/menu.html>  
