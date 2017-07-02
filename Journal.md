@@ -66,5 +66,8 @@ Looking at it now it is such a simple algorithm and places few limits on what it
 
 Addendum: Added breeze and stench detection and a small penalty, this broke the algorithm in the test grid as it could not escape being boxed in. Only when I added a reward for exploring new locations did it finally overcome its 'fear' of breezes and stenches. 
 
+Date 2/7/17   
+Added a basic menu with placeholders for File, Edit and Run. Discovered that by default Java swing does not support modern high dots per inch displays, which explains why the help system for intellij is such a rubbish small font. I have to manually set the font size to get it big enough to be readable on a modern laptop.
+
 
 
