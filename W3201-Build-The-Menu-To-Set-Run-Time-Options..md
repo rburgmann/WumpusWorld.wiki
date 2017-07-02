@@ -11,5 +11,5 @@ The menu bar for the Wumpus World Simulator is simple.
 
 
 
-Useful links:   
+[Useful links:](https://github.com/rburgmann/WumpusWorld/wiki/Useful-Links)   
 <https://docs.oracle.com/javase/tutorial/uiswing/components/menu.html>  
