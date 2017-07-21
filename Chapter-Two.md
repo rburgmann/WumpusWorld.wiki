@@ -1,2 +1,2 @@
-Date 22/07/2017.
+Date 22/07/2017.  
 I've got the core Q Learning algorithm implemented successfully as well as a graphical representation of the changing q values that are learnt. I began working on some of the housekeeping functions such as open dialog boxes so you could load different experimental configurations, when I ran into the font problem again with the high resolution monitors. Unfortunately the previous trick of explicitly setting the font size is not as successful with JFileChooser and so after reviewing some commentary on the subject I've decided i need to convert the entire application to JavaFX to get it to work properly. 
