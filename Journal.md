@@ -1,5 +1,5 @@
-My Journal 
+My Journal   
 
-## [Chapter One](https://github.com/rburgmann/WumpusWorld/wiki/Chapter One)
+[Chapter One](https://github.com/rburgmann/WumpusWorld/wiki/Chapter One)
 
-## [Chapter Two](https://github.com/rburgmann/WumpusWorld/wiki/Chapter Two)
+[Chapter Two](https://github.com/rburgmann/WumpusWorld/wiki/Chapter Two)
